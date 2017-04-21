@@ -34,7 +34,7 @@ I'm not much for censorship and telling people what to like, but I'm more privy 
 }
 ```
 
-The playlist has and requires two top-level sections: `info` and `playlist`. They both contain what they say on the tin.
+The playlist has and requires two aptly named top-level sections: `info` and `playlist`.
 
 In this example snippet, `info.service` is `youtube` so `playlist[0].qualities[0].src` is just the video ID (explained below).
 
