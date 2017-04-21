@@ -8,7 +8,9 @@ How to create a playlist:
  - Create your playlist.
  - Submit a [pull request](https://github.com/RePod/rtv/pulls) to get it added.
 
-I'm not much for censorship and telling people what to like, but I'm more privy to generally acceptable playlists (bonus points if it uses YouTube). Eventually I'll figure out a solution for custom playlists without the repository.
+Generally acceptable playlists (bonus points if YouTube) are encouraged.
+
+Custom user playlists without the repository are expected in the future.
 
 ---
 
@@ -74,5 +76,4 @@ Additional resources
 
  - [Current playlists/examples](https://github.com/RePod/rtv/tree/gh-pages/playlists)
  - [Questionable playlist generators](https://github.com/RePod/rtv/tree/gh-pages/js)
-   - I whipped these up as a stop-gap to get things rolling, they're definitely not the best.
    - Most if not all require *jQuery* (`$`) in the global namespace.
