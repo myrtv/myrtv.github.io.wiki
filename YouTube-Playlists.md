@@ -30,3 +30,9 @@ Assume a quota limit of `1,000,000 units`, per day, per API key and a playlist w
    - Caching could help reduce repeats, but only so much.
 
 While it's a drop in the bucket, it's an enforced limit I'm not happy with enabling. RTV is intended to be client-side, and while it would still be, would be passing through a "third-party" (my developer API key).
+
+---
+
+However, there is good news! Tools are *very slowly* trickling out to accommodate various users converting YouTube playlists (their own or otherwise) to RTV playlists.
+
+[Look here for playlist generation and conversion tools](https://github.com/myrtv/myrtv.github.io/tree/master/tools) for several methods on how to get a proper playlist and then add it to RTV as a custom playlist.
