@@ -6,7 +6,7 @@ How to create a playlist:
  - Read the breakdown of the template further below.
  - Examine additional resources at the bottom.
  - Create your playlist.
- - Submit a [pull request](https://github.com/RePod/rtv/pulls) to get it added.
+ - Submit a [pull request](https://github.com/myrtv/myrtv.github.io/pulls) to get it added.
 
 Generally acceptable playlists (bonus points if YouTube) are encouraged.
 
