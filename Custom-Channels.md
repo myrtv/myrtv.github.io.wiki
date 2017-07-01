@@ -15,6 +15,10 @@
 
 ---
 
+The *Custom Channels* window provides text input boxes for entering entire playlists to be shown alongside regular channels.
+
+---
+
 For automated creation, [read about the available tools](https://github.com/myrtv/myrtv.github.io/tree/master/tools).
 
 For manual creation, read about the [[Playlist Format]].
