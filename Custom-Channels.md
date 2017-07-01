@@ -9,6 +9,7 @@
      - Some add-ons/extensions might group local storage with cookies
 
 #### What they are not:
+ - Literal links to a YouTube playlist, those must be converted
  - "Official" RTV playlists that appear in the default or extra channels lists
  - Grounds to request they be made "official"
  - Stored on the RTV website or repository
