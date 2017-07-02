@@ -49,7 +49,7 @@ Info section
 
 <sup>1 Can be empty, `"name": ""`.</sup>    
 <sup>2 Optional, otherwise it will sync to literally 0 (Thursday, 1 January 1970 00:00:00).</sup>    
-<sup>3 Optional, otherwise playlists will use the HTML5 player which accepts direct links to videos like *.mp4*.</sup>
+<sup>3 Optional, otherwise playlists will use the HTML5 player which accepts direct links to videos like *.mp4*.</sup>    
 <sup>4 The shuffle is based on the number of loops made, each loop will have a unique shuffle.</sup>
 
 `name` is the only one **required**, even if *empty* or *0*. `service` must be set properly if using a service like YouTube.
