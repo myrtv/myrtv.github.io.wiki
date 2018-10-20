@@ -1,12 +1,19 @@
 How to create a playlist:
 
+#### Easy way
+
+ - Use [the playlist creator](https://myrtv.github.io/creator/)
+
+#### Not easy way
+
  - Figure out what you want to make a playlist of.
  - Know a bit of web development (not required, but will really help)
  - Read the format template below.
  - Read the breakdown of the template further below.
  - Examine additional resources at the bottom.
  - Create your playlist.
- - Add to your [[Custom Channels]] (recommended) or [request it to be added](https://github.com/myrtv/myrtv.github.io/pulls)
+
+Finally, add to your [[Custom Channels]] (recommended) or [request it to be added](https://github.com/myrtv/myrtv.github.io/pulls)
 
 ---
 
