@@ -1,5 +1,9 @@
 *The terms Playlist and Channel are used interchangeably.* 
 
+# Viewing your Custom Channels
+ - [Direct link](https://myrtv.github.io/#?custom)
+ - Guide > Select Channels > Custom Channels
+
 # Adding Custom Channels
  - Open the guide
  - Click *"Select Channels"* to open the *Select Channels* window
