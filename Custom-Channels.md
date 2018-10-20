@@ -7,7 +7,8 @@
  - Paste each given playlist in an empty text box
  - Save, and reload
 
-For automated creation, [read about the available tools](https://github.com/myrtv/myrtv.github.io/tree/master/tools).
+For automated creation, use **[the creator](https://myrtv.github.io/creator/) (highly recommended)**    
+If you like doing things the hard way, [read about other available tools](https://github.com/myrtv/myrtv.github.io/tree/master/tools).
 
 For manual creation, read about the [[Playlist Format]].
 
