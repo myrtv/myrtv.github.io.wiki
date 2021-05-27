@@ -70,10 +70,13 @@ Playlist section
 | `duration` | `integer` | 420 | Duration, in seconds, of the item. <sup>2</sup> |
 | `qualities` | `array` | `[...]` | Contains the sources to load. |
 | `qualities{}[#]` | `object` | `{"src":"vid.mp4"}` | The source. <sup>3</sup> |
+| `player` | `string` | `dailymotion` | Override the playlist's `player`<sup>3</sup> for the item. <sup>4</sup> |
+| `src` | `string` | `ABcdEFg` | Shorthand ID for providers (i.e. YT) when using appropriate `player`. <sup>3</sup> | 
 
 <sup>1 Can be empty, `"name": ""`.</sup>    
 <sup>2 ***Required***, used to determine loop and sync status. A wrong value will cause an incorrect sync and in some cases skip parts or all of an item.</sup>    
-<sup>3 ***Required***. If `info.service` is `youtube`, the value is just the video ID: `{"src": "dQw4w9WgXcQ"}`</sup>
+<sup>3 ***Required***. If `info.service` is `youtube`, the value is just the video ID: `{"src": "dQw4w9WgXcQ"}`</sup>    
+<sup>4 Allows mixing multiple providers in a single playlist.</sup>
 
 
 Additional resources
