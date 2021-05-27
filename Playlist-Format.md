@@ -78,6 +78,8 @@ Playlist section
 <sup>3 ***Required***. If `info.service` is `youtube`, the value is just the video ID: `{"src": "dQw4w9WgXcQ"}`</sup>    
 <sup>4 Allows mixing multiple providers in a single playlist.</sup>
 
+If `info.player` is `youtube` then any entry with a `src` will use that as the YT ID. If an individual item has a `player` as i.e. `html5` the player will automatically swap for that item and obey that player's (`html5`) rules and return to the playlist's `player` once an item is reached that requires it.
+
 
 Additional resources
 ---
