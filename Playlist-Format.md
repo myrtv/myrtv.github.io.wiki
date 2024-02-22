@@ -1,8 +1,8 @@
 How to create a playlist:
 
-#### Easy way
+#### 'Easy' way
 
- - Use [the playlist creator](https://myrtv.github.io/creator/)
+ - [Tools](https://github.com/myrtv/myrtv.github.io/tree/master/tools).
 
 #### Not easy way
 
